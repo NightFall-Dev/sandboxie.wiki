@@ -15,7 +15,7 @@ Source Projects (in aplhabetical order)
 
 _Note_: the core of Sandboxie are the driver, <ins>SbieDrv</ins>, the service, <ins>SbieSvc</ins>, and the injection DLL, <ins>SbieDll</ins>. Study these projects first.
 
-* Common ([\apps\common](../../raw/refs/heads/master/apps/common))
+* Common ([\apps\common](../../../raw/refs/heads/master/apps/common))
   - This builds <ins>common.lib</ins> which is used by the Control and Start projects. It contains some common GUI objects.
 
 * KmdUtil ([\install\kmdutil](../../raw/refs/heads/master/install/kmdutil))
